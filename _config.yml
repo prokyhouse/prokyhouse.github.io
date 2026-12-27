@@ -1,0 +1,7 @@
+# Общий сайт студии на GitHub Pages: главная, app-ads.txt и документы игр в папках <игра>/.
+title: Proko Dev
+url: https://proko.space
+baseurl: ""
+markdown: kramdown
+exclude:
+  - README.md

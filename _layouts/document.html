@@ -1,0 +1,22 @@
+{%- assign ru = false -%}{%- if page.lang == 'ru' -%}{%- assign ru = true -%}{%- endif -%}
+{%- assign slug = page.path | split: '/' | first -%}
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% if page.game and page.game != page.title %} · {{ page.game | escape }}{% endif %}</title>
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/proko-dev-icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/document.css' | relative_url }}">
+</head>
+<body class="{{ slug | escape }}">
+<header>
+  <a href="{% if ru %}{{ '/' | relative_url }}{% else %}{{ '/en/' | relative_url }}{% endif %}">Proko Dev</a>
+  {%- if page.title != page.game %}<a href="{{ '/' | append: slug | append: '/' | relative_url }}">{{ page.game | escape }}</a>{% endif %}
+</header>
+<main>
+{{ content }}
+</main>
+</body>
+</html>

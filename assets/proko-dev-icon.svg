@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="512" y2="512"><stop offset="0" stop-color="#8A5CFF"/><stop offset="0.55" stop-color="#4D7CFF"/><stop offset="1" stop-color="#18C2F2"/></linearGradient>
+  <radialGradient id="hl" gradientUnits="userSpaceOnUse" cx="96" cy="64" r="420">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" fill="url(#hl)"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M159 116 H235 A140.0 140.0 0 0 1 235 396 H159 A21.0 21.0 0 0 1 138 375 V137 A21.0 21.0 0 0 1 159 116 Z M180 158 H196 A44 44 0 0 1 196 246 H180 Z M180 288 H196 A86 86 0 0 0 277.86 175.63 A4 4 0 0 1 283.65 170.93 A98.0 98.0 0 0 1 235 354 H180 Z"/>
+</svg>

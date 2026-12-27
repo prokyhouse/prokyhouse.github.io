@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="{{ page.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <link rel="canonical" href="{{ page.to | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ page.to | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/document.css' | relative_url }}">
+</head>
+<body><main><p><a href="{{ page.to | relative_url }}">{{ page.title | escape }}</a></p></main></body>
+</html>
